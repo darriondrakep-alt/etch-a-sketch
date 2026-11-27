@@ -1,1 +1,1 @@
-# etch-a-skecth
+# etch-a-sketch
